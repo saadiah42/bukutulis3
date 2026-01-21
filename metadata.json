@@ -1,0 +1,7 @@
+{
+  "name": "Sistem e-Hantar Buku",
+  "description": "Aplikasi sekolah pintar untuk merekod penghantaran buku tulis murid menggunakan QR Code dan integrasi data ke Google Sheets.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
